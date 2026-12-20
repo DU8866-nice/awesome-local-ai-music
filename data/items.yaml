@@ -1,0 +1,158 @@
+# 清单数据。README.md 和 README.en.md 都由 scripts/build_readme.py 从这里生成。
+# 每个分类里按星标数从高到低排列；pin: true 的排第一，其他不在 GitHub 上的条目（url）排在最后。
+# hosted: true 表示要用云服务（需要账号或 API）；name 可以覆盖显示名。
+# 收录前每个仓库都用 lurescan 扫过，见 README 的“先读这个”。
+
+paths:
+  - zh: "在自己电脑上写一首带人声的歌"
+    en: "Make a song with vocals on your own computer"
+    items: [ACE-Music/ACE-Music-V1-Flash, fspecii/ace-step-ui, mirli-ai/soundbox]
+  - zh: "要商用：选权重明确是 Apache 2.0 的模型"
+    en: "Commercial use: models whose weights are Apache 2.0"
+    items: [HeartMuLa/heartlib, ASLP-lab/DiffRhythm]
+  - zh: "给视频配纯音乐或背景音乐"
+    en: "Score a video with instrumentals or background music"
+    items: [Stability-AI/stable-audio-tools, magenta/magenta-realtime, gabotechs/MusicGPT]
+  - zh: "写谱、出 MIDI，再自己编曲"
+    en: "Write scores or MIDI and arrange them yourself"
+    items: [AMAAI-Lab/Text2midi, ElectricAlexis/NotaGen, spotify/basic-pitch]
+  - zh: "给生成的歌分轨、做母带"
+    en: "Split and master a generated song"
+    items: [Anjok07/ultimatevocalremovergui, sergree/matchering, andremichelle/openDAW]
+
+categories:
+  - id: songs
+    zh: "写整首歌（带人声和歌词）"
+    en: "Full songs with vocals and lyrics"
+    intro_zh: "给一段风格描述和歌词，生成有人声、有伴奏的完整歌曲，就是 Suno 做的事。"
+    intro_en: "Give a style description and lyrics and get a complete song with vocals and backing, the job Suno does."
+    items:
+      - repo: ACE-Music/ACE-Music-V1-Flash
+        zh: "ACE Music v1 专为本地运行训练的版本：从一段描述和可选的歌词生成最长 10 分钟、48 kHz 立体声的整首歌，支持 30 种语言或纯音乐，边生成边能听；Apple 芯片、NVIDIA、AMD 都能跑，最低 8 GB 显存，有 macOS、Windows、Linux 安装包和中文文档。"
+        en: "The edition of ACE Music v1 trained for local inference: up to 10 minutes of 48 kHz stereo from a description and optional lyrics, sung in 30 languages or instrumental, playable while it generates; runs on Apple silicon, NVIDIA or AMD from 8 GB of GPU memory, with installers for macOS, Windows and Linux."
+      - repo: ACE-Music/ACE-Step-1.5
+        zh: "ACE-Step 1.5 音乐基础模型：在普通显卡上生成整首歌，歌词支持 50 多种语言，还能翻唱、局部重写、从人声生成伴奏；4 月发布了 40 亿参数的 XL 版。"
+        en: "The ACE-Step 1.5 music foundation model for full songs on consumer GPUs, with lyrics in 50+ languages plus covers, repainting and vocal-to-backing; a 4B-parameter XL series arrived in April."
+      - repo: multimodal-art-projection/YuE
+        zh: "YuE2：先写出可以编辑的乐谱结构再生成音频，能做零样本翻唱；模型权重学术和非商业用途免费，公司商用要另外联系授权。原版 YuE 保留在 YuE-v1 分支。"
+        en: "YuE2 composes an editable symbolic plan before generating audio and can do zero-shot covers; the weights are free for research and non-commercial use, and companies need a separate commercial licence. The original YuE lives on the YuE-v1 branch."
+      - repo: ACE-Music/ACE-Step
+        zh: "ACE-Step 第一代，很多界面和插件最早就是围绕它做的。"
+        en: "The first ACE-Step release, which many UIs and plugins were first built around."
+      - repo: HeartMuLa/heartlib
+        name: "HeartMuLa"
+        zh: "HeartMuLa 音乐基础模型系列：按歌词和风格标签生成带人声的整首歌，几乎支持所有语言；代码和模型权重都是 Apache 2.0，可以商用。"
+        en: "The HeartMuLa family of music foundation models, generating full songs with vocals from lyrics and style tags in almost any language; code and weights are Apache 2.0."
+      - repo: ASLP-lab/DiffRhythm
+        zh: "西工大 ASLP 实验室的谛韵：第一个开源的扩散式整首歌生成模型，速度很快；代码和权重都是 Apache 2.0，最低 8 GB 显存（加 --chunked 参数）。"
+        en: "DiffRhythm from NWPU's ASLP Lab, the first open diffusion model for full-length songs, and fast; code and weights are Apache 2.0, from 8 GB of VRAM with --chunked."
+      - repo: xiaomi-research/diffrhythm2
+        zh: "谛韵 2：ASLP 实验室和小米合作的下一代，歌词对得更准，歌曲结构更连贯。"
+        en: "DiffRhythm 2 from ASLP Lab and Xiaomi, with tighter lyric alignment and more coherent song structure."
+
+  - id: instrumental
+    zh: "纯音乐、配乐和实时演奏"
+    en: "Instrumentals, scoring and live play"
+    intro_zh: "没有人声的音乐、短视频配乐、音效，或者跟着你实时演奏。"
+    intro_en: "Music without vocals, background music for videos, sound effects, or playing along with you live."
+    items:
+      - repo: facebookresearch/audiocraft
+        zh: "Meta 的音频生成库，包含 MusicGen 和 AudioGen；注意模型权重是 CC-BY-NC 4.0，不能商用。"
+        en: "Meta's audio generation library with MusicGen and AudioGen; note the model weights are CC-BY-NC 4.0, so no commercial use."
+      - repo: Stability-AI/stable-audio-tools
+        zh: "Stability AI 的条件音频生成工具，用来跑和训练 Stable Audio 系列模型，适合音效和短配乐。"
+        en: "Stability AI's tools for running and training Stable Audio models, good for sound effects and short cues."
+      - repo: magenta/magenta-realtime
+        zh: "谷歌 Magenta 的开放权重实时音乐模型：MRT2 可以用文字、音频片段和 MIDI 实时引导生成，MRT3 给你输入的音轨生成伴奏。"
+        en: "Google Magenta's open-weights live music models: MRT2 is steered by text, audio prompts and MIDI in real time, and MRT3 generates an accompaniment for your track."
+      - repo: gabotechs/MusicGPT
+        zh: "在本机运行 MusicGen 的小应用，不用装 Python 或机器学习框架，各个平台都能用；目前只支持 MusicGen。"
+        en: "A small app that runs MusicGen locally on any platform without Python or ML frameworks; MusicGen only for now."
+
+  - id: apps
+    zh: "装好就能用的应用和界面"
+    en: "Apps and interfaces ready to use"
+    intro_zh: "不想写代码，就从这里挑一个装上。"
+    intro_en: "If you'd rather not write code, install one of these."
+    items:
+      - repo: fspecii/ace-step-ui
+        zh: "ACE-Step 1.5 的图形界面，像 Spotify 一样管理和播放生成的歌，全部在本地、免费。"
+        en: "A graphical interface for ACE-Step 1.5 with a Spotify-like library, free and fully local."
+      - repo: 0xShug0/audio.cpp
+        zh: "C++ 写的本地音频模型推理引擎（基于 ggml），一个运行时跑 100 多种音频模型，不用折腾 Python 环境；支持 Windows、Linux、macOS 以及 NVIDIA、AMD、Apple 芯片和纯 CPU，并列出每个模型能不能商用。"
+        en: "A C++ inference engine for local audio models built on ggml, running 100+ models in one native runtime instead of many Python environments; Windows, Linux and macOS on NVIDIA, AMD, Apple silicon or CPU, with each model family's licence listed."
+      - repo: BazedFrog/SongGeneration-Studio
+        zh: "腾讯 AI Lab LeVo（SongGeneration）模型的图形界面：写歌词、选风格就能出带人声的完整歌曲，可以用 Pinokio 一键安装；需要 10 GB 以上显存的 NVIDIA 显卡。"
+        en: "A graphical interface for Tencent AI Lab's LeVo (SongGeneration) model that makes full songs with vocals from lyrics and a style, with one-click install through Pinokio; needs an NVIDIA GPU with 10 GB+ VRAM."
+      - repo: mirli-ai/soundbox
+        name: "Mirli"
+        zh: "Mirli：本地的 ElevenLabs 加 Suno 替代品，音效、音乐和歌曲、语音合成都在一个应用里，有多轨时间线，Claude Code 等 MCP agent 也能驱动；每个模型都标出能不能商用，查不清的一律按非商用处理。"
+        en: "Mirli, a local alternative to ElevenLabs and Suno for sound effects, music, songs and speech on a multi-track timeline, drivable by MCP agents; it labels each model's licence and treats unknown ones as non-commercial."
+      - repo: filliptm/ComfyUI-FL-AceStep-Training
+        zh: "在 ComfyUI 里给 ACE-Step 1.5 训练 LoRA 的节点，用你自己的音乐训练出专属风格。"
+        en: "ComfyUI nodes for training ACE-Step 1.5 LoRAs on your own music."
+      - repo: strnad/HeartMuse
+        zh: "HeartMuLa 的网页界面，用本地大模型帮你写歌词，生成全部在本机完成。"
+        en: "A web interface for HeartMuLa that writes lyrics with a local LLM, all on your machine."
+
+  - id: midi
+    zh: "MIDI 和乐谱"
+    en: "MIDI and scores"
+    intro_zh: "生成的是音符而不是音频，可以导进编曲软件继续改。"
+    intro_en: "Generate notes instead of audio, so you can keep editing in a DAW."
+    items:
+      - repo: spotify/basic-pitch
+        zh: "Spotify 的轻量音频转 MIDI 工具，能识别弯音；可以把生成的歌扒成 MIDI 再改编。"
+        en: "Spotify's lightweight audio-to-MIDI converter with pitch-bend detection, handy for turning a generated song into editable MIDI."
+      - repo: ElectricAlexis/NotaGen
+        zh: "用大模型训练方法生成符号音乐（乐谱），重点提升音乐性。"
+        en: "Symbolic music (score) generation trained with LLM paradigms, focused on musicality."
+      - repo: SkyTNT/midi-model
+        zh: "基于 MIDI 事件的 Transformer 音乐生成模型。"
+        en: "A MIDI-event transformer for symbolic music generation."
+      - repo: AMAAI-Lab/Text2midi
+        zh: "第一个端到端从文字描述直接生成 MIDI 文件的模型。"
+        en: "The first end-to-end model that generates MIDI files straight from text."
+
+  - id: post
+    zh: "分轨、母带和歌声"
+    en: "Stems, mastering and singing"
+    intro_zh: "把生成的歌拆开重新混、做响度和母带，或者用自己授权的声库唱歌。"
+    intro_en: "Split a song to remix it, master it, or sing with a voicebank you have rights to."
+    items:
+      - repo: Anjok07/ultimatevocalremovergui
+        name: "Ultimate Vocal Remover"
+        zh: "UVR：最常用的人声、伴奏分离图形界面，用神经网络把歌拆成多轨。"
+        en: "UVR, the most widely used GUI for separating vocals and instrumentals with neural networks."
+      - repo: MoonInTheRiver/DiffSinger
+        zh: "浙大的 DiffSinger 歌声合成（浅扩散），给定乐谱和歌词合成歌声。"
+        en: "DiffSinger singing voice synthesis via shallow diffusion, from Zhejiang University: sing a score and lyrics."
+      - repo: sergree/matchering
+        zh: "参考母带处理：给一首你喜欢的参考曲，把你的歌的响度、频响和立体声宽度对齐过去。"
+        en: "Reference mastering: match your track's loudness, frequency response and stereo width to a reference song."
+      - repo: andremichelle/openDAW
+        zh: "开源网页版数字音频工作站（DAW），在浏览器里编曲、混音，不用装软件。"
+        en: "An open-source web-based digital audio workstation for arranging and mixing in the browser."
+      - repo: nomadkaraoke/python-audio-separator
+        zh: "命令行和 Python 库形式的分轨工具（人声、伴奏等），适合批量处理或写进自己的流程。"
+        en: "Stem separation (vocals, instrumentals and more) as a CLI or Python library, good for batch jobs and pipelines."
+      - repo: open-mmlab/Amphion
+        zh: "音频、音乐和语音生成的研究工具箱，适合想自己训练或改模型的人。"
+        en: "A research toolkit for audio, music and speech generation, for people who want to train or modify models."
+
+related:
+  - repo: Curated-Awesome-Lists/awesome-ai-music-generation
+    zh: "AI 音乐生成的资源和项目合集。"
+    en: "Resources and projects for AI music generation."
+  - repo: wildminder/awesome-ai-voice
+    zh: "开源语音合成、声音克隆和音乐生成模型合集。"
+    en: "Open-source TTS, voice cloning and music generation models."
+  - repo: BinWang28/audio-ai-hub
+    zh: "音频 AI 研究的论文、开放模型、基准和数据集。"
+    en: "Papers, open models, benchmarks and datasets for audio AI research."
+  - repo: yzfly/awesome-music-prompts
+    zh: "音乐生成的提示词合集。"
+    en: "Prompts for music generation."
+  - repo: DU8866-nice/lurescan
+    zh: "下载前检查一个 GitHub 仓库是不是钓鱼诱饵，本清单收录前用它扫过每个仓库（本清单作者的项目）。"
+    en: "Checks whether a GitHub repo is a malware lure before you run anything; every repo here was scanned with it (by the author of this list)."

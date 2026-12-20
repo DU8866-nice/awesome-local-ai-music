@@ -1,0 +1,38 @@
+name: 推荐项目 / Recommend a project
+description: 推荐一个本地 AI 音乐项目 / Suggest a local AI music project
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址 / Repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 写整首歌（带人声和歌词） / Full songs with vocals and lyrics
+        - 纯音乐、配乐和实时演奏 / Instrumentals, scoring and live play
+        - 装好就能用的应用和界面 / Apps and interfaces ready to use
+        - MIDI 和乐谱 / MIDI and scores
+        - 分轨、母带和歌声 / Stems, mastering and singing
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它做什么？要多少显存？模型权重能商用吗？ / What does it do? How much VRAM? Can the weights be used commercially?
+    validations:
+      required: true
+  - type: checkboxes
+    id: source
+    attributes:
+      label: 源码 / Source code
+      options:
+        - label: 仓库里有真实的源码，不只是安装包 / The repo contains real source code, not just an installer
+          required: true
