@@ -12,7 +12,7 @@
 
 这份清单按“你要做什么”分类，并标出每个模型的权重许可证。写歌这件事，能不能商用往往比音质更要紧。
 
-收录 27 个项目 · 星标数据更新于 2026-12-20
+收录 27 个项目 · 星标数据更新于 2026-12-21
 
 ## 目录
 
@@ -57,9 +57,9 @@
 
 给一段风格描述和歌词，生成有人声、有伴奏的完整歌曲，就是 Suno 做的事。
 
-- **[ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** — ACE-Step 1.5 音乐基础模型：在普通显卡上生成整首歌，歌词支持 50 多种语言，还能翻唱、局部重写、从人声生成伴奏；4 月发布了 40 亿参数的 XL 版。 <sub>⭐ 16.3k · 更新于 2026-12</sub>
+- **[ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** — ACE-Step 1.5 音乐基础模型：在普通显卡上生成整首歌，歌词支持 50 多种语言，还能翻唱、局部重写、从人声生成伴奏；4 月发布了 40 亿参数的 XL 版。 <sub>⭐ 16.4k · 更新于 2026-12</sub>
 - **[YuE](https://github.com/multimodal-art-projection/YuE)** — YuE2：先写出可以编辑的乐谱结构再生成音频，能做零样本翻唱；模型权重学术和非商业用途免费，公司商用要另外联系授权。原版 YuE 保留在 YuE-v1 分支。 <sub>⭐ 14.1k · 更新于 2026-11</sub>
-- **[ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** 🆕 — ACE Music v1 专为本地运行训练的版本：从一段描述和可选的歌词生成最长 10 分钟、48 kHz 立体声的整首歌，支持 30 种语言或纯音乐，边生成边能听；Apple 芯片、NVIDIA、AMD 都能跑，最低 8 GB 显存，有 macOS、Windows、Linux 安装包和中文文档。 <sub>⭐ 5.5k · 更新于 2026-12</sub>
+- **[ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** 🆕 — ACE Music v1 专为本地运行训练的版本：从一段描述和可选的歌词生成最长 10 分钟、48 kHz 立体声的整首歌，支持 30 种语言或纯音乐，边生成边能听；Apple 芯片、NVIDIA、AMD 都能跑，最低 8 GB 显存，有 macOS、Windows、Linux 安装包和中文文档。 <sub>⭐ 7k · 更新于 2026-12</sub>
 - **[ACE-Step](https://github.com/ACE-Music/ACE-Step)** — ACE-Step 第一代，很多界面和插件最早就是围绕它做的。 <sub>⭐ 5.3k · 更新于 2026-12</sub>
 - **[HeartMuLa](https://github.com/HeartMuLa/heartlib)** — HeartMuLa 音乐基础模型系列：按歌词和风格标签生成带人声的整首歌，几乎支持所有语言；代码和模型权重都是 Apache 2.0，可以商用。 <sub>⭐ 3.9k · 更新于 2026-12</sub>
 - **[DiffRhythm](https://github.com/ASLP-lab/DiffRhythm)** 💤 — 西工大 ASLP 实验室的谛韵：第一个开源的扩散式整首歌生成模型，速度很快；代码和权重都是 Apache 2.0，最低 8 GB 显存（加 --chunked 参数）。 <sub>⭐ 2.4k · 更新于 2025-11</sub>
@@ -83,8 +83,8 @@
 - **[ace-step-ui](https://github.com/fspecii/ace-step-ui)** — ACE-Step 1.5 的图形界面，像 Spotify 一样管理和播放生成的歌，全部在本地、免费。 <sub>⭐ 5.4k · 更新于 2026-06</sub>
 - **[audio.cpp](https://github.com/0xShug0/audio.cpp)** — C++ 写的本地音频模型推理引擎（基于 ggml），一个运行时跑 100 多种音频模型，不用折腾 Python 环境；支持 Windows、Linux、macOS 以及 NVIDIA、AMD、Apple 芯片和纯 CPU，并列出每个模型能不能商用。 <sub>⭐ 4.9k · 更新于 2026-12</sub>
 - **[SongGeneration-Studio](https://github.com/BazedFrog/SongGeneration-Studio)** — 腾讯 AI Lab LeVo（SongGeneration）模型的图形界面：写歌词、选风格就能出带人声的完整歌曲，可以用 Pinokio 一键安装；需要 10 GB 以上显存的 NVIDIA 显卡。 <sub>⭐ 617 · 更新于 2026-01</sub>
-- **[Mirli](https://github.com/mirli-ai/soundbox)** — Mirli：本地的 ElevenLabs 加 Suno 替代品，音效、音乐和歌曲、语音合成都在一个应用里，有多轨时间线，Claude Code 等 MCP agent 也能驱动；每个模型都标出能不能商用，查不清的一律按非商用处理。 <sub>⭐ 376 · 更新于 2026-12</sub>
-- **[ComfyUI-FL-AceStep-Training](https://github.com/filliptm/ComfyUI-FL-AceStep-Training)** — 在 ComfyUI 里给 ACE-Step 1.5 训练 LoRA 的节点，用你自己的音乐训练出专属风格。 <sub>⭐ 159 · 更新于 2026-04</sub>
+- **[Mirli](https://github.com/mirli-ai/soundbox)** — Mirli：本地的 ElevenLabs 加 Suno 替代品，音效、音乐和歌曲、语音合成都在一个应用里，有多轨时间线，Claude Code 等 MCP agent 也能驱动；每个模型都标出能不能商用，查不清的一律按非商用处理。 <sub>⭐ 525 · 更新于 2026-12</sub>
+- **[ComfyUI-FL-AceStep-Training](https://github.com/filliptm/ComfyUI-FL-AceStep-Training)** — 在 ComfyUI 里给 ACE-Step 1.5 训练 LoRA 的节点，用你自己的音乐训练出专属风格。 <sub>⭐ 161 · 更新于 2026-04</sub>
 - **[HeartMuse](https://github.com/strnad/HeartMuse)** — HeartMuLa 的网页界面，用本地大模型帮你写歌词，生成全部在本机完成。 <sub>⭐ 29 · 更新于 2026-11</sub>
 
 <a id="cat-midi"></a>

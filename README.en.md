@@ -12,7 +12,7 @@ On 11 December, ACE Music open-sourced [ACE Music V1 Flash](https://github.com/A
 
 This list is grouped by what you want to do and notes each model's weight licence. For songs, whether you can use the result commercially often matters more than sound quality.
 
-27 projects · star counts refreshed 2026-12-20
+27 projects · star counts refreshed 2026-12-21
 
 ## Contents
 
@@ -57,9 +57,9 @@ Every repo was scanned with [lurescan](https://github.com/DU8866-nice/lurescan),
 
 Give a style description and lyrics and get a complete song with vocals and backing, the job Suno does.
 
-- **[ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** — The ACE-Step 1.5 music foundation model for full songs on consumer GPUs, with lyrics in 50+ languages plus covers, repainting and vocal-to-backing; a 4B-parameter XL series arrived in April. <sub>⭐ 16.3k · updated 2026-12</sub>
+- **[ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** — The ACE-Step 1.5 music foundation model for full songs on consumer GPUs, with lyrics in 50+ languages plus covers, repainting and vocal-to-backing; a 4B-parameter XL series arrived in April. <sub>⭐ 16.4k · updated 2026-12</sub>
 - **[YuE](https://github.com/multimodal-art-projection/YuE)** — YuE2 composes an editable symbolic plan before generating audio and can do zero-shot covers; the weights are free for research and non-commercial use, and companies need a separate commercial licence. The original YuE lives on the YuE-v1 branch. <sub>⭐ 14.1k · updated 2026-11</sub>
-- **[ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** 🆕 — The edition of ACE Music v1 trained for local inference: up to 10 minutes of 48 kHz stereo from a description and optional lyrics, sung in 30 languages or instrumental, playable while it generates; runs on Apple silicon, NVIDIA or AMD from 8 GB of GPU memory, with installers for macOS, Windows and Linux. <sub>⭐ 5.5k · updated 2026-12</sub>
+- **[ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** 🆕 — The edition of ACE Music v1 trained for local inference: up to 10 minutes of 48 kHz stereo from a description and optional lyrics, sung in 30 languages or instrumental, playable while it generates; runs on Apple silicon, NVIDIA or AMD from 8 GB of GPU memory, with installers for macOS, Windows and Linux. <sub>⭐ 7k · updated 2026-12</sub>
 - **[ACE-Step](https://github.com/ACE-Music/ACE-Step)** — The first ACE-Step release, which many UIs and plugins were first built around. <sub>⭐ 5.3k · updated 2026-12</sub>
 - **[HeartMuLa](https://github.com/HeartMuLa/heartlib)** — The HeartMuLa family of music foundation models, generating full songs with vocals from lyrics and style tags in almost any language; code and weights are Apache 2.0. <sub>⭐ 3.9k · updated 2026-12</sub>
 - **[DiffRhythm](https://github.com/ASLP-lab/DiffRhythm)** 💤 — DiffRhythm from NWPU's ASLP Lab, the first open diffusion model for full-length songs, and fast; code and weights are Apache 2.0, from 8 GB of VRAM with --chunked. <sub>⭐ 2.4k · updated 2025-11</sub>
@@ -83,8 +83,8 @@ If you'd rather not write code, install one of these.
 - **[ace-step-ui](https://github.com/fspecii/ace-step-ui)** — A graphical interface for ACE-Step 1.5 with a Spotify-like library, free and fully local. <sub>⭐ 5.4k · updated 2026-06</sub>
 - **[audio.cpp](https://github.com/0xShug0/audio.cpp)** — A C++ inference engine for local audio models built on ggml, running 100+ models in one native runtime instead of many Python environments; Windows, Linux and macOS on NVIDIA, AMD, Apple silicon or CPU, with each model family's licence listed. <sub>⭐ 4.9k · updated 2026-12</sub>
 - **[SongGeneration-Studio](https://github.com/BazedFrog/SongGeneration-Studio)** — A graphical interface for Tencent AI Lab's LeVo (SongGeneration) model that makes full songs with vocals from lyrics and a style, with one-click install through Pinokio; needs an NVIDIA GPU with 10 GB+ VRAM. <sub>⭐ 617 · updated 2026-01</sub>
-- **[Mirli](https://github.com/mirli-ai/soundbox)** — Mirli, a local alternative to ElevenLabs and Suno for sound effects, music, songs and speech on a multi-track timeline, drivable by MCP agents; it labels each model's licence and treats unknown ones as non-commercial. <sub>⭐ 376 · updated 2026-12</sub>
-- **[ComfyUI-FL-AceStep-Training](https://github.com/filliptm/ComfyUI-FL-AceStep-Training)** — ComfyUI nodes for training ACE-Step 1.5 LoRAs on your own music. <sub>⭐ 159 · updated 2026-04</sub>
+- **[Mirli](https://github.com/mirli-ai/soundbox)** — Mirli, a local alternative to ElevenLabs and Suno for sound effects, music, songs and speech on a multi-track timeline, drivable by MCP agents; it labels each model's licence and treats unknown ones as non-commercial. <sub>⭐ 525 · updated 2026-12</sub>
+- **[ComfyUI-FL-AceStep-Training](https://github.com/filliptm/ComfyUI-FL-AceStep-Training)** — ComfyUI nodes for training ACE-Step 1.5 LoRAs on your own music. <sub>⭐ 161 · updated 2026-04</sub>
 - **[HeartMuse](https://github.com/strnad/HeartMuse)** — A web interface for HeartMuLa that writes lyrics with a local LLM, all on your machine. <sub>⭐ 29 · updated 2026-11</sub>
 
 <a id="cat-midi"></a>

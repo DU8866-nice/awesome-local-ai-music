@@ -2,39 +2,39 @@
  "0xShug0/audio.cpp": {
   "archived": false,
   "created": "2026-06-23",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "NOASSERTION",
-  "pushed": "2026-12-19",
-  "stars": 4917
+  "pushed": "2026-12-21",
+  "stars": 4939
  },
  "ACE-Music/ACE-Music-V1-Flash": {
   "archived": false,
   "created": "2026-12-11",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-19",
-  "stars": 5481
+  "pushed": "2026-12-21",
+  "stars": 6955
  },
  "ACE-Music/ACE-Step": {
   "archived": false,
   "created": "2025-04-28",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-12-14",
-  "stars": 5265
+  "stars": 5280
  },
  "ACE-Music/ACE-Step-1.5": {
   "archived": false,
   "created": "2025-09-04",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 16286
+  "stars": 16358
  },
  "AMAAI-Lab/Text2midi": {
   "archived": false,
   "created": "2024-12-19",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2025-02-28",
   "stars": 187
@@ -42,23 +42,23 @@
  "ASLP-lab/DiffRhythm": {
   "archived": false,
   "created": "2025-02-23",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2025-11-27",
-  "stars": 2397
+  "stars": 2398
  },
  "Anjok07/ultimatevocalremovergui": {
   "archived": false,
   "created": "2020-07-20",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "NOASSERTION",
   "pushed": "2026-12-18",
-  "stars": 28153
+  "stars": 28204
  },
  "BazedFrog/SongGeneration-Studio": {
   "archived": false,
   "created": "2025-12-02",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2026-01-25",
   "stars": 617
@@ -66,7 +66,7 @@
  "BinWang28/audio-ai-hub": {
   "archived": false,
   "created": "2024-06-15",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2026-12-14",
   "stars": 968
@@ -74,7 +74,7 @@
  "Curated-Awesome-Lists/awesome-ai-music-generation": {
   "archived": false,
   "created": "2023-11-03",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-09-04",
   "stars": 518
@@ -82,7 +82,7 @@
  "DU8866-nice/lurescan": {
   "archived": false,
   "created": "2026-11-23",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-23",
   "stars": 1
@@ -90,7 +90,7 @@
  "ElectricAlexis/NotaGen": {
   "archived": false,
   "created": "2024-06-01",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2025-04-21",
   "stars": 1256
@@ -98,15 +98,15 @@
  "HeartMuLa/heartlib": {
   "archived": false,
   "created": "2026-01-15",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-12-08",
-  "stars": 3881
+  "stars": 3884
  },
  "MoonInTheRiver/DiffSinger": {
   "archived": false,
   "created": "2021-12-17",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-07-24",
   "stars": 4933
@@ -114,7 +114,7 @@
  "SkyTNT/midi-model": {
   "archived": false,
   "created": "2023-08-25",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2024-12-31",
   "stars": 387
@@ -122,7 +122,7 @@
  "Stability-AI/stable-audio-tools": {
   "archived": false,
   "created": "2023-05-23",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-01",
   "stars": 3939
@@ -130,39 +130,39 @@
  "andremichelle/openDAW": {
   "archived": false,
   "created": "2025-02-18",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "AGPL-3.0",
   "pushed": "2026-12-18",
-  "stars": 2576
+  "stars": 2582
  },
  "facebookresearch/audiocraft": {
   "archived": false,
   "created": "2023-06-08",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-03-03",
-  "stars": 24060
+  "stars": 24075
  },
  "filliptm/ComfyUI-FL-AceStep-Training": {
   "archived": false,
   "created": "2026-02-09",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2026-04-25",
-  "stars": 159
+  "stars": 161
  },
  "fspecii/ace-step-ui": {
   "archived": false,
   "created": "2026-02-04",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2026-06-27",
-  "stars": 5366
+  "stars": 5367
  },
  "gabotechs/MusicGPT": {
   "archived": false,
   "created": "2024-05-03",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2025-02-09",
   "stars": 1478
@@ -170,39 +170,39 @@
  "magenta/magenta-realtime": {
   "archived": false,
   "created": "2025-06-12",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-12-18",
-  "stars": 2270
+  "stars": 2277
  },
  "mirli-ai/soundbox": {
   "archived": false,
   "created": "2026-10-13",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-12-19",
-  "stars": 376
+  "pushed": "2026-12-21",
+  "stars": 525
  },
  "multimodal-art-projection/YuE": {
   "archived": false,
   "created": "2025-01-23",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-11-01",
-  "stars": 14092
+  "stars": 14115
  },
  "nomadkaraoke/python-audio-separator": {
   "archived": false,
   "created": "2023-06-30",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 1581
+  "stars": 1584
  },
  "open-mmlab/Amphion": {
   "archived": false,
   "created": "2023-11-15",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-03-25",
   "stars": 10366
@@ -210,23 +210,23 @@
  "sergree/matchering": {
   "archived": false,
   "created": "2018-09-28",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "GPL-3.0",
-  "pushed": "2026-12-19",
-  "stars": 2780
+  "pushed": "2026-12-20",
+  "stars": 2786
  },
  "spotify/basic-pitch": {
   "archived": false,
   "created": "2022-05-03",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2025-11-13",
-  "stars": 6268
+  "stars": 6274
  },
  "strnad/HeartMuse": {
   "archived": false,
   "created": "2026-01-31",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-07",
   "stars": 29
@@ -234,15 +234,15 @@
  "wildminder/awesome-ai-voice": {
   "archived": false,
   "created": "2026-03-10",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-12-13",
+  "pushed": "2026-12-21",
   "stars": 589
  },
  "xiaomi-research/diffrhythm2": {
   "archived": false,
   "created": "2025-10-23",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2025-11-06",
   "stars": 128
@@ -250,7 +250,7 @@
  "yzfly/awesome-music-prompts": {
   "archived": false,
   "created": "2023-07-16",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-14",
   "stars": 54
